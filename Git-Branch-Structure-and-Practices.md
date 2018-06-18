@@ -14,23 +14,31 @@ The master branch (also sometimes called production) contains the latest stable 
 
 Merge from: **Nothing**
 
-Merge to: **Master, Staging**
+Merge to: **Master, Staging, Testing**
 
 The Hotfix branch is created when there is an issue in your master branch that must be fixed immediately.  It is a carbon copy of the master branch and is used for testing a fix before merging back into master.  A second hotfix branch is sometimes created when doing bug fixes for the staging branch. The hotfix branch is typically deleted once the fix has been made.
 
 # Staging
 
+Merge from: **Testing, Hotfix**
+
+Merge to: **Master, Testing**
+
+The staging branch is an demo ready build of your project that is very close to becoming a stable release.  When the testing phase has begun, no new features are to be merged into staging and only bug fixes should be made at this point.  Merging to testing is rare and is only done once the testing phase is finished.
+
+# Testing
+
 Merge from: **Development, Hotfix**
 
-Merge to: **Master, Development**
+Merge to: **Development, Staging**
 
-The staging branch is an unstable build of your project that is in the process of becoming the next stable release.  When the testing phase has begun, no new features are to be merged into staging and only bug fixes should be made at this point.  Merging to development is rare and is only done once the testing phase is finished.
+The testing branch is the transition from making features to doing bug fixes and testing.  Testers in the team will use this branch to test the new features and find bugs.  Once the testing is complete, it is merged into staging.
 
 # Development
 
 Merge from: **User, Feature**
 
-Merge to: **User, Feature, Staging**
+Merge to: **User, Feature, Testing**
 
 The development branch is the most recent unstable build of your project.  When the branch is close to stable and ready for testing, it will be merged into the staging branch. The user branch will typically merge into the development branch when the user is ready to add their changes to the project. It is important that the feature and user branches are up to date with development to prevent conflicts when merging.
 
