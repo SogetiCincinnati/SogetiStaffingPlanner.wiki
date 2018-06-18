@@ -1,6 +1,6 @@
 Making branches in your project is important for organization and collaboration.  Keeping a well thought out structure with your branches will allow teams to be productive and will prevent most problems when building a release.  To understand each branch, let's look at a basic structure of branches.
 
-<img src='https://github.com/PrestonSogeti/pictures/blob/master/GitDiagram.png?raw=true' width='600px'>
+<img src='https://raw.githubusercontent.com/PrestonSogeti/pictures/master/GitDiagram.png' width='600px'>
 
 # Master / Production
 
